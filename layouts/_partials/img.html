@@ -1,0 +1,5 @@
+{{- /* dict: res, spec (Hugo image spec), alt, class, eager */ -}}
+{{- $img := .res.Process (printf "%s webp" .spec) -}}
+<img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ .alt }}"
+  {{- with .class }} class="{{ . }}"{{ end }}{{ if not .eager }} loading="lazy"{{ end }} decoding="async">
+{{- /**/ -}}

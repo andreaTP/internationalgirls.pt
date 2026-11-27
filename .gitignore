@@ -1,0 +1,9 @@
+# raw Google Sites exports
+/Takeout/
+/test/
+/dump.sh
+
+# hugo
+/public/
+/resources/_gen/
+.hugo_build.lock

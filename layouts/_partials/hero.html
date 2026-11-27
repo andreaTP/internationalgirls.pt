@@ -1,0 +1,13 @@
+{{ with .Params.hero -}}
+{{ $r := partial "resource.html" (dict "page" $ "path" .) -}}
+{{ $anchor := $.Params.heroAnchor | default "Center" -}}
+{{ $w := math.Min 1920 $r.Width | int -}}
+{{ $big := $r.Fill (printf "%dx%d %s webp" $w (div $w 2) $anchor) -}}
+{{ $small := $r.Fill (printf "%dx%d %s webp" 960 640 $anchor) -}}
+<section class="hero">
+  <img class="hero-img" src="{{ $big.RelPermalink }}"
+    srcset="{{ $small.RelPermalink }} 960w, {{ $big.RelPermalink }} {{ $big.Width }}w"
+    sizes="100vw" width="{{ $big.Width }}" height="{{ $big.Height }}" alt="" fetchpriority="high">
+  <h1 class="hero-title">{{ $.Params.heroTitle | default $.Title }}</h1>
+</section>
+{{- end }}

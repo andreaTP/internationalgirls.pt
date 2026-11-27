@@ -1,0 +1,20 @@
+{{ define "main" }}
+{{ partial "hero.html" . }}
+<section class="band">
+  <div class="wrap">
+    {{ with .Content }}<div class="narrow prose intro">{{ . }}</div>{{ end }}
+    <div class="grid grid-4">
+      {{- range .Pages.ByWeight }}{{ $p := . }}
+      <article class="card testimonial" id="{{ .File.ContentBaseName }}">
+        {{- with .Resources.GetMatch "foto.*" }}
+        <figure class="portrait">
+          {{ partial "img.html" (dict "res" . "spec" "resize 440x" "alt" (printf "Retrato de %s" $p.Title)) }}
+        </figure>
+        {{- end }}
+        <div class="card-body prose">{{ .Content }}</div>
+      </article>
+      {{- end }}
+    </div>
+  </div>
+</section>
+{{ end }}

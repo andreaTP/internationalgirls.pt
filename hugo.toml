@@ -1,0 +1,38 @@
+baseURL = "https://internationalgirls.pt/"
+languageCode = "pt-PT"
+defaultContentLanguage = "pt"
+title = "International Girls"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "rss"]
+
+[params]
+description = "Comunidade de mulheres de todo o mundo que vivem em Lisboa e acreditam no poder do encontro, da partilha e da diversidade."
+
+[imaging]
+quality = 80
+resampleFilter = "Lanczos"
+
+[[menus.main]]
+name = "Página inicial"
+pageRef = "/"
+weight = 10
+
+[[menus.main]]
+name = "Quem somos"
+pageRef = "/quem-somos"
+weight = 20
+
+[[menus.main]]
+name = "Projetos"
+pageRef = "/projetos"
+weight = 30
+
+[[menus.main]]
+name = "Testemunhos"
+pageRef = "/testemunhos"
+weight = 40
+
+[[menus.main]]
+name = "Junta-te a nós"
+pageRef = "/junta-te-a-nos"
+weight = 50

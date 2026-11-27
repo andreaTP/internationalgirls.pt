@@ -1,0 +1,57 @@
+{{ define "main" }}
+<section class="band">
+  <div class="wrap split split-text-first">
+    <div class="split-text prose">
+      <h1 class="display title-red">{{ .Title }}</h1>
+      {{ .Content }}
+    </div>
+    {{ with .Params.image -}}
+    <figure class="split-media">
+      {{ partial "img.html" (dict "res" ($.Resources.Get .) "spec" "fit 1000x1000" "alt" $.Params.imageAlt "eager" true) }}
+    </figure>
+    {{- end }}
+  </div>
+</section>
+
+{{ with .Params.founder -}}
+<section class="band band-grey">
+  <div class="wrap split">
+    <figure class="split-media">
+      {{ partial "img.html" (dict "res" ($.Resources.Get .image) "spec" "fit 1000x1000" "alt" .imageAlt) }}
+      <figcaption>{{ .caption }}</figcaption>
+    </figure>
+    <div class="split-text prose accent">{{ .bio | $.RenderString }}</div>
+  </div>
+</section>
+{{- end }}
+
+<section class="band">
+  <div class="wrap narrow">
+    <h2 class="display center accent">{{ .Params.areasTitle }}</h2>
+    <div class="prose accent">{{ .Params.areasIntro | $.RenderString (dict "display" "block") }}</div>
+  </div>
+</section>
+
+<section class="band band-grey">
+  <div class="wrap grid grid-3">
+    {{- range .Params.areas }}
+    <article class="card area" id="{{ .title | urlize }}">
+      <figure class="card-media">
+        {{ partial "img.html" (dict "res" ($.Resources.Get .image) "spec" "fill 900x900 Center" "alt" .imageAlt) }}
+      </figure>
+      <h3 class="area-title accent">{{ .title }}</h3>
+      <p class="area-subtitle accent"><strong>{{ .subtitle }}</strong></p>
+      <div class="prose">
+        {{ .body | $.RenderString (dict "display" "block") }}
+        <p><strong>O que fazemos:</strong></p>
+        <ul class="area-list">
+          {{- range .items }}
+          <li>{{ . | $.RenderString }}</li>
+          {{- end }}
+        </ul>
+      </div>
+    </article>
+    {{- end }}
+  </div>
+</section>
+{{ end }}

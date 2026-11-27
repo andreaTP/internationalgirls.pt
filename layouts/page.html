@@ -1,0 +1,9 @@
+{{ define "main" }}
+{{ partial "hero.html" . }}
+<section class="band">
+  <div class="wrap narrow prose">
+    {{ if not .Params.hero }}<h1 class="display title-red">{{ .Title }}</h1>{{ end }}
+    {{ .Content }}
+  </div>
+</section>
+{{ end }}

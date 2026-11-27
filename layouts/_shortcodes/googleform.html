@@ -1,0 +1,12 @@
+{{- /* Usage: {{< googleform src="https://docs.google.com/forms/d/e/<id>/viewform" height="1400" >}} */ -}}
+{{- $height := .Get "height" | default 1400 -}}
+{{- with .Get "src" -}}
+{{- $sep := cond (strings.Contains . "?") "&" "?" -}}
+<div class="form-embed">
+  <iframe src="{{ printf "%s%sembedded=true" . $sep }}" height="{{ $height }}" loading="lazy" title="Formulário de inscrição">A carregar…</iframe>
+</div>
+<p class="form-fallback"><a href="{{ . }}" target="_blank" rel="noopener">Abrir o formulário numa nova janela</a></p>
+{{- else -}}
+{{- warnf "%s: Google Form URL not set" $.Page.File.Path -}}
+<p class="notice">O formulário de inscrição estará disponível em breve.</p>
+{{- end -}}

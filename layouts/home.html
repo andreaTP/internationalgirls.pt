@@ -1,0 +1,16 @@
+{{ define "main" }}
+{{ partial "hero.html" . }}
+<section class="band band-grey">
+  <div class="wrap split">
+    {{ with .Params.image -}}
+    <figure class="split-media">
+      {{ partial "img.html" (dict "res" (partial "resource.html" (dict "page" $ "path" .)) "spec" "fit 1000x1000" "alt" $.Params.imageAlt) }}
+    </figure>
+    {{- end }}
+    <div class="split-text prose">
+      <h2 class="display-md title-red">{{ site.Title }}</h2>
+      {{ .Content }}
+    </div>
+  </div>
+</section>
+{{ end }}

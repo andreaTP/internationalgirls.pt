@@ -1,0 +1,2 @@
+{{- /* Resolve a path to a page resource, falling back to a global asset. */ -}}
+{{- return or (.page.Resources.Get .path) (resources.Get .path) -}}
