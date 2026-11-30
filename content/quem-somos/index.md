@@ -33,7 +33,7 @@ areas:
       - Celebração de efemérides culturais e religiosas
       - Parcerias com escolas, embaixadas e instituições para partilha cultural
   - title: Turismo Consciente
-    subtitle: Explorar com empatia, conhecer com propósito
+    subtitle: Explorar com empatia
     image: area-turismo.jpg
     imageAlt: Visita de grupo a uma exposição no Museu Nacional de Etnologia
     body: Acreditamos no turismo como forma de inclusão. Desenvolvemos visitas guiadas por bairros populares e zonas menos turísticas de Lisboa, lideradas por mulheres da comunidade que partilham a sua perspetiva e vivência da cidade. Também visitamos outras associações, espaços culturais e projetos de mulheres, em Portugal e noutros países.
