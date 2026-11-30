@@ -11,7 +11,7 @@ founder:
   caption: Francesca Moja - Fundadora
   anchor: Left
   bio: |
-    **Francesca Moja** é italiana e vive em Lisboa há oito anos. Professora qualificada de Italiano para Estrangeiros e de Inglês, soma mais de quinze anos de experiência no ensino, em diversos ciclos, tanto em Itália como em Portugal. É mestre em Interculturalidade pela Universidade de Varese e complementou a sua formação com estudos na Irlanda e num programa Erasmus em Malta, reforçando uma visão internacional e humanista da educação.
+    **Francesca Moja** é italiana e vive em Lisboa desde 2017. Professora qualificada de Italiano para Estrangeiros e de Inglês, soma mais de quinze anos de experiência no ensino, em diversos ciclos, tanto em Itália como em Portugal. É mestre em Interculturalidade pela Universidade de Varese e complementou a sua formação com estudos na Irlanda e num programa Erasmus em Malta, reforçando uma visão internacional e humanista da educação.
 
     Ao longo do seu percurso, envolveu-se em projectos de apoio a mulheres refugiadas, a comunidades de etnias minoritárias (como a comunidade rom) e no ensino inclusivo a alunos com deficiência física e mental. Realizou também uma marcante experiência de voluntariado internacional na favela de Kibera, em Nairobi, onde trabalhou com meninos de rua, aprofundando ainda mais o seu compromisso com a justiça social e a dignidade humana.
 
