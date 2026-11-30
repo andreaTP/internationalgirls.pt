@@ -4,7 +4,7 @@ description: Atividades culturais, passeios conscientes e encontros sobre cidada
 hero: images/hero-projetos.jpg
 cascade:
   - build:
-      render: never
+      render: always
       list: always
       publishResources: false
     target:

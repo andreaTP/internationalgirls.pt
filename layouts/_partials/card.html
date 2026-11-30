@@ -1,0 +1,21 @@
+{{- /* Project card. dict: page, eager */ -}}
+{{- $p := .page -}}
+<article class="card" id="{{ $p.File.ContentBaseName }}">
+  <a class="card-link" href="{{ $p.RelPermalink }}">
+    {{- with $p.Resources.GetMatch "foto.*" }}
+    <div class="card-media">
+      {{ partial "img.html" (dict "res" . "ratio" "4:3" "anchor" ($p.Params.imageAnchor | default "Center") "widths" (slice 400 560 720 900) "sizes" "(min-width: 1200px) 370px, (min-width: 700px) 45vw, 92vw" "alt" ($p.Params.imageAlt | default "") "eager" $.eager) }}
+    </div>
+    {{- else }}
+    <div class="card-media card-media-logo" aria-hidden="true">
+      {{- $logo := (resources.Get "images/logo.png").Resize "320x webp" }}
+      <img src="{{ $logo.RelPermalink }}" width="160" height="160" alt="" loading="lazy">
+    </div>
+    {{- end }}
+    <div class="card-body">
+      <h2 class="card-title">{{ $p.Title }}</h2>
+      <p class="card-teaser">{{ $p.Plain | htmlUnescape | truncate 140 }}</p>
+      <span class="card-more">Ler mais <span aria-hidden="true">→</span></span>
+    </div>
+  </a>
+</article>

@@ -1,8 +1,8 @@
 {{ define "main" }}
 {{ partial "hero.html" . }}
-<section class="band">
-  <div class="wrap narrow prose">
-    {{ if not .Params.hero }}<h1 class="display title-red">{{ .Title }}</h1>{{ end }}
+<section class="section">
+  <div class="wrap narrow center-block prose">
+    {{ if not .Params.hero }}<h1 class="h-display"><span class="mark">{{ .Title }}</span></h1>{{ end }}
     {{ .Content }}
   </div>
 </section>

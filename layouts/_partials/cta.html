@@ -1,0 +1,8 @@
+{{ with site.GetPage "/junta-te-a-nos" -}}
+<section class="section section-berry wave">
+  <div class="wrap narrow center-block center">
+    <p class="cta-text">{{ .Description }}</p>
+    <a class="btn btn-light" href="{{ .RelPermalink }}">{{ .Title }}</a>
+  </div>
+</section>
+{{- end }}

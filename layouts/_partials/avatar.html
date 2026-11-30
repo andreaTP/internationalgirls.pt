@@ -1,0 +1,18 @@
+{{- /* Portrait, or an initials badge in the same strawberry shape. dict: page, eager */ -}}
+{{- $p := .page -}}
+{{- with $p.Resources.GetMatch "foto.*" -}}
+{{ partial "img.html" (dict "res" . "widths" (slice 230 460) "sizes" "(min-width: 760px) 260px, 200px" "alt" (printf "Retrato de %s" $p.Title) "class" "avatar" "eager" $.eager "lqip" false) }}
+{{- else -}}
+{{- $parts := split $p.Title " " -}}
+{{- $ini := printf "%s%s" (substr (index $parts 0) 0 1) (substr (index $parts (sub (len $parts) 1)) 0 1) -}}
+<svg class="avatar avatar-{{ mod $p.Weight 3 }}" viewBox="0 0 460 530" aria-hidden="true">
+  <circle class="avatar-bg" cx="230" cy="330" r="200"/>
+  <text x="230" y="335" text-anchor="middle" dominant-baseline="central">{{ $ini }}</text>
+  <g class="avatar-leaves">
+    <ellipse cx="295" cy="81" rx="30" ry="70" transform="rotate(-8 295 81)"/>
+    <ellipse cx="335" cy="87" rx="30" ry="70" transform="rotate(25 335 87)"/>
+    <ellipse cx="367" cy="117" rx="28" ry="66" transform="rotate(62 367 117)"/>
+    <path d="M305 150 285 22M305 150 362 32M305 150 420 85"/>
+  </g>
+</svg>
+{{- end -}}

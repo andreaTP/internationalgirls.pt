@@ -4,7 +4,7 @@ description: Conhece algumas das mulheres que fazem parte das International Girl
 hero: images/hero-testemunhos.jpg
 cascade:
   - build:
-      render: never
+      render: always
       list: always
       publishResources: false
     target:

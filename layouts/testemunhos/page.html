@@ -1,0 +1,15 @@
+{{ define "main" }}
+<article class="section section-pink detail">
+  <div class="wrap narrow center-block">
+    <p class="back"><a class="pill" href="{{ .CurrentSection.RelPermalink }}">← Todos os testemunhos</a></p>
+    <div class="person">
+      <div class="person-avatar">{{ partial "avatar.html" (dict "page" . "eager" true) }}</div>
+      <div>
+        <h1 class="h-display"><span class="mark">{{ .Title }}</span></h1>
+        <div class="detail-body prose">{{ .Content }}</div>
+      </div>
+    </div>
+    {{ partial "prevnext.html" . }}
+  </div>
+</article>
+{{ end }}

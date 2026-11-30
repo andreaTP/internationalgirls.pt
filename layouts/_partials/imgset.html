@@ -1,0 +1,40 @@
+{{- /* dict: res, ratio ("w:h" or ""), anchor, widths, lqip (bool, default on for non-PNG). Returns dict srcset, big, count, lqip. */ -}}
+{{- $r := .res -}}
+{{- $anchor := .anchor | default "Center" -}}
+{{- $rw := 0 -}}
+{{- $rh := 0 -}}
+{{- $maxW := $r.Width -}}
+{{- with .ratio -}}
+  {{- $p := split . ":" -}}
+  {{- $rw = int (index $p 0) -}}
+  {{- $rh = int (index $p 1) -}}
+  {{- $maxW = math.Min $r.Width (div (mul $r.Height $rw) $rh) | int -}}
+{{- end -}}
+{{- $seen := slice -}}
+{{- $set := slice -}}
+{{- range .widths | default (slice 400 700 1000) -}}
+  {{- $w := math.Min . $maxW | int -}}
+  {{- if not (in $seen $w) -}}
+    {{- $seen = $seen | append $w -}}
+    {{- if $rw -}}
+      {{- $set = $set | append ($r.Fill (printf "%dx%d %s webp" $w (div (mul $w $rh) $rw) $anchor)) -}}
+    {{- else -}}
+      {{- $set = $set | append ($r.Resize (printf "%dx webp" $w)) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $srcset := slice -}}
+{{- range $set -}}
+  {{- $srcset = $srcset | append (printf "%s %dw" .RelPermalink .Width) -}}
+{{- end -}}
+{{- $lqip := "" -}}
+{{- if and (ne .lqip false) (ne $r.MediaType.SubType "png") -}}
+  {{- $lq := "" -}}
+  {{- if $rw -}}
+    {{- $lq = $r.Fill (printf "16x%d %s webp q20" (div (mul 16 $rh) $rw) $anchor) -}}
+  {{- else -}}
+    {{- $lq = $r.Resize "16x webp q20" -}}
+  {{- end -}}
+  {{- $lqip = printf "background-image:url(data:%s;base64,%s)" $lq.MediaType.Type ($lq.Content | base64Encode) -}}
+{{- end -}}
+{{- return dict "srcset" (delimit $srcset ", ") "big" (index $set (sub (len $set) 1)) "count" (len $set) "lqip" $lqip -}}
