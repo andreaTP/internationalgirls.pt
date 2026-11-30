@@ -19,7 +19,7 @@
 {{ $qs := . -}}
 <section class="section">
   <div class="wrap">
-    <h2 class="h-display center"><span class="mark">{{ .Params.areasTitle | lower | strings.FirstUpper }}</span></h2>
+    <h2 class="h-display center"><span class="mark">{{ .Params.areasTitle }}</span></h2>
     <div class="tiles">
       {{- range $i, $a := .Params.areas }}
       <a class="tile tile-{{ $i }}" href="{{ $qs.RelPermalink }}#{{ $a.title | urlize }}">
