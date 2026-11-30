@@ -8,6 +8,7 @@
 {{ partial "header.html" . }}
 <main id="main">
 {{ block "main" . }}{{ end }}
+{{ if not (or (eq .Kind "404") (eq .RelPermalink "/junta-te-a-nos/")) }}{{ partial "cta.html" . }}{{ end }}
 </main>
 {{ partial "footer.html" . }}
 </body>

@@ -1,16 +1,69 @@
 {{ define "main" }}
 {{ partial "hero.html" . }}
-<section class="band band-grey">
+
+<section class="section section-pink wave">
   <div class="wrap split">
     {{ with .Params.image -}}
-    <figure class="split-media">
-      {{ partial "img.html" (dict "res" (partial "resource.html" (dict "page" $ "path" .)) "spec" "fit 1000x1000" "alt" $.Params.imageAlt) }}
+    <figure class="split-media tilt">
+      {{ partial "img.html" (dict "res" (partial "resource.html" (dict "page" $ "path" .)) "ratio" "1:1" "widths" (slice 480 640 800) "sizes" "(min-width: 900px) 480px, 92vw" "alt" $.Params.imageAlt) }}
     </figure>
     {{- end }}
     <div class="split-text prose">
-      <h2 class="display-md title-red">{{ site.Title }}</h2>
+      <h2 class="h-display"><span class="mark">{{ site.Title }}</span></h2>
       {{ .Content }}
     </div>
   </div>
 </section>
+
+{{ with site.GetPage "/quem-somos" -}}
+{{ $qs := . -}}
+<section class="section">
+  <div class="wrap">
+    <h2 class="h-display center"><span class="mark">{{ .Params.areasTitle | lower | strings.FirstUpper }}</span></h2>
+    <div class="tiles">
+      {{- range $i, $a := .Params.areas }}
+      <a class="tile tile-{{ $i }}" href="{{ $qs.RelPermalink }}#{{ $a.title | urlize }}">
+        <span class="tile-title">{{ $a.title }}</span>
+        <span class="tile-sub">{{ $a.subtitle }}</span>
+        <span class="tile-more" aria-hidden="true">→</span>
+      </a>
+      {{- end }}
+    </div>
+  </div>
+</section>
+{{- end }}
+
+{{ with site.GetPage "/projetos" -}}
+<section class="section section-pink wave">
+  <div class="wrap">
+    <h2 class="h-display center"><span class="mark">{{ .Title }}</span></h2>
+    <div class="grid grid-cards">
+      {{- $n := 0 }}
+      {{- range .Pages.ByWeight }}
+      {{- if and (lt $n 3) (.Resources.GetMatch "foto.*") }}
+      {{- $n = add $n 1 }}
+      {{ partial "card.html" (dict "page" .) }}
+      {{- end }}
+      {{- end }}
+    </div>
+    <p class="center more-link"><a class="btn" href="{{ .RelPermalink }}">Ver todos os projetos</a></p>
+  </div>
+</section>
+{{- end }}
+
+{{ with site.GetPage "/testemunhos" -}}
+<section class="section">
+  <div class="wrap">
+    <h2 class="h-display center"><span class="mark">{{ .Title }}</span></h2>
+    <ul class="faces">
+      {{- range .Pages.ByWeight }}
+      {{- if .Resources.GetMatch "foto.*" }}
+      <li><a href="{{ .RelPermalink }}">{{ partial "avatar.html" (dict "page" .) }}<span>{{ .Title }}</span></a></li>
+      {{- end }}
+      {{- end }}
+    </ul>
+    <p class="center more-link"><a class="btn" href="{{ .RelPermalink }}">Conhece todas as histórias</a></p>
+  </div>
+</section>
+{{- end }}
 {{ end }}

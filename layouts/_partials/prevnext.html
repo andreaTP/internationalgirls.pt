@@ -1,0 +1,18 @@
+{{- $p := . -}}
+{{- $pages := $p.CurrentSection.Pages.ByWeight -}}
+{{- $prev := false -}}
+{{- $next := false -}}
+{{- range $i, $e := $pages -}}
+  {{- if eq $e.RelPermalink $p.RelPermalink -}}
+    {{- if gt $i 0 }}{{ $prev = index $pages (sub $i 1) }}{{ end -}}
+    {{- if lt (add $i 1) (len $pages) }}{{ $next = index $pages (add $i 1) }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+<nav class="prevnext" aria-label="Navegação">
+  {{- with $prev }}
+  <a class="pn" href="{{ .RelPermalink }}" rel="prev"><span class="pn-label">← Anterior</span><span class="pn-title">{{ .Title }}</span></a>
+  {{- end }}
+  {{- with $next }}
+  <a class="pn pn-next" href="{{ .RelPermalink }}" rel="next"><span class="pn-label">Seguinte →</span><span class="pn-title">{{ .Title }}</span></a>
+  {{- end }}
+</nav>

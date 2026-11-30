@@ -1,17 +1,20 @@
 {{ define "main" }}
 {{ partial "hero.html" . }}
-<section class="band">
+<section class="section section-pink wave">
   <div class="wrap">
-    {{ with .Content }}<div class="narrow prose intro">{{ . }}</div>{{ end }}
-    <div class="grid grid-4">
-      {{- range .Pages.ByWeight }}{{ $p := . }}
-      <article class="card testimonial" id="{{ .File.ContentBaseName }}">
-        {{- with .Resources.GetMatch "foto.*" }}
-        <figure class="portrait">
-          {{ partial "img.html" (dict "res" . "spec" "resize 440x" "alt" (printf "Retrato de %s" $p.Title)) }}
-        </figure>
-        {{- end }}
-        <div class="card-body prose">{{ .Content }}</div>
+    {{ with .Content }}<div class="narrow center-block prose lead">{{ . }}</div>{{ end }}
+    <div class="grid grid-people">
+      {{- range $i, $p := .Pages.ByWeight }}
+      {{- $teaser := $p.Plain | htmlUnescape | strings.TrimPrefix $p.Title | strings.TrimLeft ", " | strings.TrimSpace | truncate 120 }}
+      <article class="card card-person" id="{{ $p.File.ContentBaseName }}">
+        <a class="card-link" href="{{ $p.RelPermalink }}">
+          {{ partial "avatar.html" (dict "page" $p "eager" (lt $i 4)) }}
+          <div class="card-body">
+            <h2 class="card-title">{{ $p.Title }}</h2>
+            <p class="card-teaser">{{ $teaser }}</p>
+            <span class="card-more">Ler mais <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
       </article>
       {{- end }}
     </div>

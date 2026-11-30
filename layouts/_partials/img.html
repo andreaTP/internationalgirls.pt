@@ -1,5 +1,9 @@
-{{- /* dict: res, spec (Hugo image spec), alt, class, eager */ -}}
-{{- $img := .res.Process (printf "%s webp" .spec) -}}
-<img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ .alt }}"
-  {{- with .class }} class="{{ . }}"{{ end }}{{ if not .eager }} loading="lazy"{{ end }} decoding="async">
+{{- /* dict: res, ratio, anchor, widths, sizes, alt, class, eager, priority, lqip */ -}}
+{{- $s := partial "imgset.html" . -}}
+<img src="{{ $s.big.RelPermalink }}"
+  {{- if gt $s.count 1 }} srcset="{{ $s.srcset }}" sizes="{{ .sizes | default "100vw" }}"{{ end }}
+  {{- "" }} width="{{ $s.big.Width }}" height="{{ $s.big.Height }}" alt="{{ .alt }}"
+  {{- with .class }} class="{{ . }}"{{ end }}
+  {{- with $s.lqip }} style="{{ . | safeCSS }}"{{ end }}
+  {{- if .priority }} fetchpriority="high"{{ else if not .eager }} loading="lazy"{{ end }} decoding="async">
 {{- /**/ -}}

@@ -1,13 +1,22 @@
 {{ with .Params.hero -}}
 {{ $r := partial "resource.html" (dict "page" $ "path" .) -}}
 {{ $anchor := $.Params.heroAnchor | default "Center" -}}
-{{ $w := math.Min 1920 $r.Width | int -}}
-{{ $big := $r.Fill (printf "%dx%d %s webp" $w (div $w 2) $anchor) -}}
-{{ $small := $r.Fill (printf "%dx%d %s webp" 960 640 $anchor) -}}
+{{ $d := partial "imgset.html" (dict "res" $r "ratio" "2:1" "anchor" $anchor "widths" (slice 960 1440 1920)) -}}
+{{ $m := partial "imgset.html" (dict "res" $r "ratio" "4:5" "anchor" $anchor "widths" (slice 480 640 800 960) "lqip" false) -}}
 <section class="hero">
-  <img class="hero-img" src="{{ $big.RelPermalink }}"
-    srcset="{{ $small.RelPermalink }} 960w, {{ $big.RelPermalink }} {{ $big.Width }}w"
-    sizes="100vw" width="{{ $big.Width }}" height="{{ $big.Height }}" alt="" fetchpriority="high">
-  <h1 class="hero-title">{{ $.Params.heroTitle | default $.Title }}</h1>
+  <picture>
+    <source media="(max-width: 700px)" srcset="{{ $m.srcset }}" sizes="100vw" width="{{ $m.big.Width }}" height="{{ $m.big.Height }}">
+    <img class="hero-img" src="{{ $d.big.RelPermalink }}" srcset="{{ $d.srcset }}" sizes="100vw" width="{{ $d.big.Width }}" height="{{ $d.big.Height }}" alt="" fetchpriority="high" style="{{ $d.lqip | safeCSS }}">
+  </picture>
+  <div class="wrap hero-inner">
+    <h1 class="hero-title"><span class="sticker">{{ $.Params.heroTitle | default $.Title }}</span></h1>
+    {{- with $.Params.heroCtas }}
+    <p class="hero-ctas">
+      {{- range . }}
+      <a class="btn {{ .style }}" href="{{ .url | relURL }}">{{ .label }}</a>
+      {{- end }}
+    </p>
+    {{- end }}
+  </div>
 </section>
 {{- end }}

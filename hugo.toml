@@ -9,7 +9,7 @@ disableKinds = ["taxonomy", "term", "rss"]
 description = "Comunidade de mulheres de todo o mundo que vivem em Lisboa e acreditam no poder do encontro, da partilha e da diversidade."
 
 [imaging]
-quality = 80
+quality = 72
 resampleFilter = "Lanczos"
 
 [[menus.main]]

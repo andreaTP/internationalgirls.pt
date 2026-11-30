@@ -9,6 +9,7 @@ founder:
   image: francesca-moja.jpg
   imageAlt: Francesca Moja, fundadora da International Girls, encostada a um mural colorido
   caption: Francesca Moja - Fundadora
+  anchor: Left
   bio: |
     **Francesca Moja** é italiana e vive em Lisboa há oito anos. Professora qualificada de Italiano para Estrangeiros e de Inglês, soma mais de quinze anos de experiência no ensino, em diversos ciclos, tanto em Itália como em Portugal. É mestre em Interculturalidade pela Universidade de Varese e complementou a sua formação com estudos na Irlanda e num programa Erasmus em Malta, reforçando uma visão internacional e humanista da educação.
 
