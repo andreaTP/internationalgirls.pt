@@ -27,7 +27,7 @@
 
 <section class="section" id="areas">
   <div class="wrap">
-    <h2 class="h-display center"><span class="mark">{{ .Params.areasTitle | lower | strings.FirstUpper }}</span></h2>
+    <h2 class="h-display center"><span class="mark">{{ .Params.areasTitle }}</span></h2>
     <div class="narrow center-block prose lead center">{{ .Params.areasIntro | $.RenderString (dict "display" "block") }}</div>
     <div class="grid grid-areas">
       {{- range $i, $a := .Params.areas }}

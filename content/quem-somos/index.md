@@ -18,8 +18,8 @@ founder:
     Movida pelos valores da empatia, inclusão e partilha, fundou a associação INTERNATIONAL GIRLS, um espaço de encontro, crescimento e colaboração entre mulheres de diferentes culturas, com o propósito de criar redes de apoio, diálogo e inspiração mútua.
 
     Publicou um artigo sobre interlinguística na revista científica da Universidade de Milão, contribuindo para o debate académico sobre educação e diversidade cultural. Desde 2021, integra a equipa da Junta de Freguesia de Belém, no pelouro da Cultura, Turismo e Cidadania, onde coordena projetos centrados na valorização da diversidade, no empoderamento feminino e na participação ativa da comunidade. Criou a sessão dedicada às Mulheres na Biblioteca da Junta, assim como atividades ligadas às línguas estrangeiras, incluindo aulas e encontros interculturais.
-areasTitle: ÁREAS DE ATUAÇÃO
-areasIntro: Na ***International Girls***, acreditamos que a integração vai muito além da adaptação — ela nasce do envolvimento, da partilha e da construção de espaços onde todas as vozes contam. Por isso, organizamos as nossas atividades em três grandes áreas de atuação, que refletem o que somos e o que queremos cultivar.
+areasTitle: Áreas de Atuação
+areasIntro: "Na ***International Girls*** acreditamos que a integração vai muito além da adaptação: nasce do envolvimento, da partilha e da construção de espaços onde todas as vozes contam. Por isso, organizamos as nossas atividades em três grandes áreas de atuação, que refletem o que somos e o que queremos cultivar."
 areas:
   - title: Cultura
     subtitle: Celebrar a diversidade, partilhar raízes
