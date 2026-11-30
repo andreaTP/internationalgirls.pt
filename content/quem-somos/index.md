@@ -56,7 +56,7 @@ areas:
 ---
 A ***International Girls*** é uma associação criada por nós, mulheres de diferentes origens, culturas e línguas, que nos encontrámos em Lisboa com um desejo comum: criar laços, partilhar experiências e construir uma rede de apoio onde todas nos sintamos em casa.
 
-Somos uma comunidade viva, feita de encontros, afetos, histórias e sonhos. Juntamos mulheres migrantes e portuguesas, com percursos distintos, mas com a mesma vontade de acolher, aprender, ensinar e crescer em conjunto. Cada uma de nós traz a sua bagagem e é recebida com respeito, curiosidade e empatia.
+Somos uma comunidade viva, feita de encontros, afetos, histórias e sonhos. Juntamos mulheres migrantes e portuguesas, com percursos distintos, mas com a mesma vontade de crescer em conjunto. Cada uma de nós traz a sua bagagem e é recebida com respeito, curiosidade e empatia.
 
 Acreditamos que a diversidade é uma força, e que a integração começa com um sorriso, uma conversa, uma mão estendida. Por isso, criamos espaços seguros para partilha, escuta e envolvimento: organizamos eventos culturais, grupos de apoio emocional, aulas de línguas, passeios e atividades pensadas por e para as mulheres que fazem parte desta rede.
 
