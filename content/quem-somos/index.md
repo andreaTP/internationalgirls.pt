@@ -42,8 +42,8 @@ areas:
       - Passeios culturais em Lisboa e arredores
       - Viagens de intercâmbio com outras associações
       - Mapas afetivos da cidade partilhados pela comunidade
-  - title: Cidadania e Comunidade
-    subtitle: Cuidar, escutar, participar
+  - title: Cidadania
+    subtitle: Cuidar, escutar, participar com propósito
     image: area-cidadania.jpg
     imageAlt: Grupo de mulheres sorridentes com livros e folhetos nas mãos
     body: Queremos criar espaços onde as mulheres possam expressar-se, aprender e contribuir. Organizamos encontros mensais sobre temas importantes como maternidade, racismo, integração, saúde mental e direitos das mulheres. Também promovemos ações simbólicas, como os bancos vermelhos contra a violência de género, e criamos oportunidades de voluntariado e partilha de saberes.
