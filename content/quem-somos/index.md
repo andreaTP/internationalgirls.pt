@@ -62,4 +62,4 @@ Acreditamos que a diversidade é uma força, e que a integração começa com um
 
 O nosso trabalho é coletivo e orgânico. Não temos todas as respostas, mas caminhamos juntas. Valorizamos a justiça social e o empoderamento: sementes que, ao serem cuidadas, florescem em relações transformadoras.
 
-Junta-se a nós quem acredita num mundo mais justo, mais próximo e mais humano. Porque aqui, cada mulher conta. E cada encontro é uma oportunidade para criarmos algo bonito.
+Junta-se a nós quem acredita num mundo mais justo. Porque aqui, cada mulher conta. E cada encontro é uma oportunidade para criarmos uma sociedade mais humana.
