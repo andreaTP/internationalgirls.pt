@@ -60,6 +60,6 @@ Somos uma comunidade viva, feita de encontros, afetos, histórias e sonhos. Junt
 
 Acreditamos que a diversidade é uma força, e que a integração começa com um sorriso, uma conversa, uma mão estendida. Por isso, criamos espaços seguros para partilha, escuta e envolvimento: organizamos eventos culturais, grupos de apoio emocional, aulas de línguas, passeios e atividades pensadas por e para as mulheres que fazem parte desta rede.
 
-O nosso trabalho é coletivo e orgânico. Não temos todas as respostas, mas caminhamos juntas. Valorizamos a solidariedade, a justiça social, a inclusão e o empoderamento — sementes que, ao serem cuidadas, florescem em relações fortes e transformadoras.
+O nosso trabalho é coletivo e orgânico. Não temos todas as respostas, mas caminhamos juntas. Valorizamos a justiça social e o empoderamento: sementes que, ao serem cuidadas, florescem em relações transformadoras.
 
 Junta-se a nós quem acredita num mundo mais justo, mais próximo e mais humano. Porque aqui, cada mulher conta. E cada encontro é uma oportunidade para criarmos algo bonito.
