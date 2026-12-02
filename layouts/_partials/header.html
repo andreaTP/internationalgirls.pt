@@ -18,7 +18,7 @@
     {{- if ne .Kind "404" }}{{ range .Translations }}{{ $alt = . }}{{ end }}{{ end }}
     {{- if not $alt }}{{ range site.Home.Translations }}{{ $alt = . }}{{ end }}{{ end }}
     {{- with $alt }}
-    <a class="lang-switch" href="{{ .RelPermalink }}" hreflang="{{ .Language.LanguageCode }}" lang="{{ .Language.LanguageCode }}">{{ upper .Language.Lang }}<span class="visually-hidden"> – {{ .Language.LanguageName }}</span></a>
+    <a class="lang-switch" href="{{ .RelPermalink }}" hreflang="{{ .Language.LanguageCode }}" lang="{{ .Language.LanguageCode }}">{{ partial "flag.html" .Language.Lang }}<span class="lang-code">{{ upper .Language.Lang }}</span><span class="visually-hidden"> – {{ .Language.LanguageName }}</span></a>
     {{- end }}
   </div>
 </header>
