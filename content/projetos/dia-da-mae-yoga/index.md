@@ -1,9 +1,9 @@
 ---
-title: DIA DA MÃE - YOGA NA LINHA DO CORAÇÃO
+title: DIA DA MÃE — YOGA NA LINHA DO CORAÇÃO
 weight: 6
 imageAlt: Mães e filhas a praticar yoga ao ar livre, na floresta de Monsanto
 ---
-As International Girls organizaram um encontro especial para celebrar o Dia da Mãe, com a professora de yoga Rita Goldrajch, criadora do método Yoga no Coração.
+As International Girls organizaram um encontro especial para celebrar o Dia da Mãe, com a professora de yoga Rita Goldrajch, criadora do método “Yoga no Coração”.
 
 O evento decorreu na encantadora floresta de Monsanto, em Montes Claros, Lisboa, e contou com a presença de mães e filhas de várias nacionalidades, num ambiente de serenidade e ligação à natureza.
 
