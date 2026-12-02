@@ -8,11 +8,11 @@
     {{- if lt (add $i 1) (len $pages) }}{{ $next = index $pages (add $i 1) }}{{ end -}}
   {{- end -}}
 {{- end -}}
-<nav class="prevnext" aria-label="Navegação">
+<nav class="prevnext" aria-label="{{ i18n "pagination" }}">
   {{- with $prev }}
-  <a class="pn" href="{{ .RelPermalink }}" rel="prev"><span class="pn-label">← Anterior</span><span class="pn-title">{{ .Title }}</span></a>
+  <a class="pn" href="{{ .RelPermalink }}" rel="prev"><span class="pn-label">← {{ i18n "prev" }}</span><span class="pn-title">{{ .Title }}</span></a>
   {{- end }}
   {{- with $next }}
-  <a class="pn pn-next" href="{{ .RelPermalink }}" rel="next"><span class="pn-label">Seguinte →</span><span class="pn-title">{{ .Title }}</span></a>
+  <a class="pn pn-next" href="{{ .RelPermalink }}" rel="next"><span class="pn-label">{{ i18n "next" }} →</span><span class="pn-title">{{ .Title }}</span></a>
   {{- end }}
 </nav>

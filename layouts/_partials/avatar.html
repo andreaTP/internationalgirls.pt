@@ -1,7 +1,7 @@
 {{- /* Portrait, or an initials badge in the same strawberry shape. dict: page, eager */ -}}
 {{- $p := .page -}}
 {{- with $p.Resources.GetMatch "foto.*" -}}
-{{ partial "img.html" (dict "res" . "widths" (slice 230 460) "sizes" "(min-width: 760px) 260px, 200px" "alt" (printf "Retrato de %s" $p.Title) "class" "avatar" "eager" $.eager "lqip" false) }}
+{{ partial "img.html" (dict "res" . "widths" (slice 230 460) "sizes" "(min-width: 760px) 260px, 200px" "alt" (i18n "portraitOf" $p.Title) "class" "avatar" "eager" $.eager "lqip" false) }}
 {{- else -}}
 {{- $parts := split $p.Title " " -}}
 {{- $ini := printf "%s%s" (substr (index $parts 0) 0 1) (substr (index $parts (sub (len $parts) 1)) 0 1) -}}

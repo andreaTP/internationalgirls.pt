@@ -15,7 +15,7 @@
     <div class="card-body">
       <h2 class="card-title">{{ $p.Title }}</h2>
       <p class="card-teaser">{{ $p.Plain | htmlUnescape | truncate 140 }}</p>
-      <span class="card-more">Ler mais <span aria-hidden="true">→</span></span>
+      <span class="card-more">{{ i18n "readMore" }} <span aria-hidden="true">→</span></span>
     </div>
   </a>
 </article>

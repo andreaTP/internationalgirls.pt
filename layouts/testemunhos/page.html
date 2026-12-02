@@ -1,7 +1,7 @@
 {{ define "main" }}
 <article class="section section-pink detail">
   <div class="wrap narrow center-block">
-    <p class="back"><a class="pill" href="{{ .CurrentSection.RelPermalink }}">← Todos os testemunhos</a></p>
+    <p class="back"><a class="pill" href="{{ .CurrentSection.RelPermalink }}">← {{ i18n "allTestimonials" }}</a></p>
     <div class="person">
       <div class="person-avatar">{{ partial "avatar.html" (dict "page" . "eager" true) }}</div>
       <div>

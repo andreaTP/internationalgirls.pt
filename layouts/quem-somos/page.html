@@ -39,7 +39,7 @@
         {{ partial "img.html" (dict "res" ($.Resources.Get .image) "ratio" "4:3" "widths" (slice 400 560 720 900) "sizes" "(min-width: 1200px) 370px, (min-width: 700px) 45vw, 92vw" "alt" .imageAlt) }}
         <div class="area-body">
           {{ .body | $.RenderString (dict "display" "block") }}
-          <p class="area-list-title">O que fazemos:</p>
+          <p class="area-list-title">{{ i18n "whatWeDo" }}</p>
           <ul class="leaf-list">
             {{- range .items }}
             <li>{{ . | $.RenderString }}</li>

@@ -1,7 +1,7 @@
 {{ define "main" }}
 <article class="section section-pink detail">
   <div class="wrap narrow center-block">
-    <p class="back"><a class="pill" href="{{ .CurrentSection.RelPermalink }}">← Todos os projetos</a></p>
+    <p class="back"><a class="pill" href="{{ .CurrentSection.RelPermalink }}">← {{ i18n "allProjects" }}</a></p>
     <h1 class="detail-title"><span class="sticker">{{ .Title }}</span></h1>
     {{ with .Resources.GetMatch "foto.*" -}}
     <figure class="detail-media">
@@ -12,7 +12,7 @@
     {{ with (.Resources.Match "galeria/*").ByType "image" -}}
     <div class="gallery">
       {{- range $i, $g := . }}
-      <a href="{{ ($g.Resize "1600x webp").RelPermalink }}">{{ partial "img.html" (dict "res" $g "ratio" "1:1" "widths" (slice 300 600) "sizes" "(min-width: 900px) 260px, 45vw" "alt" (printf "%s — fotografia %d" $.Title (add $i 1))) }}</a>
+      <a href="{{ ($g.Resize "1600x webp").RelPermalink }}">{{ partial "img.html" (dict "res" $g "ratio" "1:1" "widths" (slice 300 600) "sizes" "(min-width: 900px) 260px, 45vw" "alt" (i18n "photoN" (dict "title" $.Title "n" (add $i 1)))) }}</a>
       {{- end }}
     </div>
     {{- end }}

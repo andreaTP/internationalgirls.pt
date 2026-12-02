@@ -13,7 +13,8 @@
     {{- with $.Params.heroCtas }}
     <p class="hero-ctas">
       {{- range . }}
-      <a class="btn {{ .style }}" href="{{ .url | relURL }}">{{ .label }}</a>
+      {{- $href := .url | relURL }}{{ with .page }}{{ with site.GetPage . }}{{ $href = .RelPermalink }}{{ end }}{{ end }}
+      <a class="btn {{ .style }}" href="{{ $href }}">{{ .label }}</a>
       {{- end }}
     </p>
     {{- end }}
