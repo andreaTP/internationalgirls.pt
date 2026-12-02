@@ -10,6 +10,6 @@ O encontro reuniu muitas pessoas e teve um impacto social importante, promovendo
 
 As International Girls participaram com entusiasmo, felizes por poderem ajudar a desmistificar preconceitos.
 
-Agradecemos ao Instituto Italiano de Cultura, representado pela amiga Silvana, e ao Instituto Cultural Romeno, representado pela amiga Michaela, pelo acolhimento e organização.
+Agradecemos ao Instituto Italiano de Cultura, representado pela amiga Silvana, e ao Instituto Cultural Romeno, representado pela amiga Michaela, pelo acolhimento e pela organização.
 
-Uma iniciativa essencial para reforçar o respeito e a inclusão da comunidade cigana na sociedade portuguesa.
+Uma iniciativa essencial para reforçar o respeito pela comunidade cigana e a sua inclusão na sociedade portuguesa.

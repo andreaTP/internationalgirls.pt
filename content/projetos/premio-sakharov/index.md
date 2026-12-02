@@ -1,5 +1,5 @@
 ---
-title: “Mulheres Laureadas com o Prémio Sakharov”
+title: MULHERES LAUREADAS COM O PRÉMIO SAKHAROV
 weight: 7
 imageAlt: Visita à exposição “Mulheres Laureadas com o Prémio Sakharov”, na Biblioteca de Loures
 ---

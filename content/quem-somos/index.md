@@ -1,6 +1,6 @@
 ---
 title: Quem somos
-description: A International Girls é uma associação criada por mulheres de diferentes origens, culturas e línguas que se encontraram em Lisboa.
+description: A International Girls é uma associação criada por mulheres de diferentes origens, culturas e línguas, que se encontraram em Lisboa.
 build:
   publishResources: false
 image: mural.jpg
@@ -8,14 +8,14 @@ imageAlt: Mulher a olhar para um grande mural com rostos de mulheres pintado num
 founder:
   image: francesca-moja.jpg
   imageAlt: Francesca Moja, fundadora da International Girls, encostada a um mural colorido
-  caption: Francesca Moja - Fundadora
+  caption: Francesca Moja — Fundadora
   anchor: Left
   bio: |
     **Francesca Moja** é italiana e vive em Lisboa desde 2017. Professora qualificada de Italiano para Estrangeiros e de Inglês, soma mais de quinze anos de experiência no ensino, em diversos ciclos, tanto em Itália como em Portugal. É mestre em Interculturalidade pela Universidade de Varese e complementou a sua formação com estudos na Irlanda e num programa Erasmus em Malta, reforçando uma visão internacional e humanista da educação.
 
-    Ao longo do seu percurso, envolveu-se em projetos de apoio a mulheres refugiadas, a comunidades de etnias minoritárias (como a comunidade rom) e no ensino inclusivo a alunos com deficiência física e mental. Realizou também uma marcante experiência de voluntariado internacional na favela de Kibera, em Nairóbi, onde trabalhou com meninos de rua, aprofundando ainda mais o seu compromisso com a justiça social e a dignidade humana.
+    Ao longo do seu percurso, envolveu-se em projetos de apoio a mulheres refugiadas, a comunidades de etnias minoritárias (como a comunidade rom) e no ensino inclusivo a alunos com deficiência física e intelectual. Realizou também uma marcante experiência de voluntariado internacional no bairro de lata de Kibera, em Nairóbi, onde trabalhou com meninos de rua, aprofundando ainda mais o seu compromisso com a justiça social e a dignidade humana.
 
-    Movida pelos valores da empatia, inclusão e partilha, fundou a associação INTERNATIONAL GIRLS, um espaço de encontro, crescimento e colaboração entre mulheres de diferentes culturas, com o propósito de criar redes de apoio, diálogo e inspiração mútua.
+    Movida pelos valores da empatia, inclusão e partilha, fundou a associação International Girls, um espaço de encontro, crescimento e colaboração entre mulheres de diferentes culturas, com o propósito de criar redes de apoio, diálogo e inspiração mútua.
 
     Publicou um artigo sobre Interlinguística na revista científica da Universidade de Milão, contribuindo para o debate académico sobre a diversidade cultural. Desde 2021, integra a equipa da Junta de Freguesia de Belém, em Lisboa, onde coordena a área da Cidadania, criando projetos centrados na valorização da diversidade e dos Direitos Humanos.
 areasTitle: Áreas de Atuação
