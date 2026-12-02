@@ -1,0 +1,18 @@
+{{- /* Round flag icon for a language code. */ -}}
+{{- if eq . "en" -}}
+<svg class="flag" viewBox="15 0 30 30" width="22" height="22" aria-hidden="true">
+  <clipPath id="flag-uk-t"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath>
+  <path d="M0 0h60v30H0z" fill="#012169"/>
+  <path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/>
+  <path d="M0 0l60 30m0-30L0 30" clip-path="url(#flag-uk-t)" stroke="#c8102e" stroke-width="4"/>
+  <path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/>
+  <path d="M30 0v30M0 15h60" stroke="#c8102e" stroke-width="6"/>
+</svg>
+{{- else if eq . "pt" -}}
+<svg class="flag" viewBox="40 0 400 400" width="22" height="22" aria-hidden="true">
+  <path d="M0 0h240v400H0z" fill="#046a38"/>
+  <path d="M240 0h360v400H240z" fill="#da291c"/>
+  <circle cx="240" cy="200" r="92" fill="none" stroke="#ffe900" stroke-width="26"/>
+  <path d="M192 140h96v74a48 48 0 0 1-96 0z" fill="#fff" stroke="#da291c" stroke-width="16"/>
+</svg>
+{{- end -}}
