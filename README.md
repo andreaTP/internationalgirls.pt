@@ -23,6 +23,12 @@ Open http://localhost:1313. `hugo --gc --minify` produces the production build i
 
 **New testimonial:** create `content/testemunhos/<slug>/index.md` with a `title` (the person's name) and a `weight`. It gets a card on `/testemunhos/` and its own page. A portrait (`foto.png` or `foto.jpg`) is optional; without one the card shows the person's initials.
 
+## English version
+
+The site is bilingual: Portuguese at `/` and English under `/en/`. Every Portuguese file has an English twin next to it with `.en` before the extension (`index.md` → `index.en.md`, `_index.md` → `_index.en.md`, `junta-te-a-nos.md` → `junta-te-a-nos.en.md`). The twin shares the photos in the same folder. When you add or change a project or testimonial, update both files; a page without an `.en` twin simply has no English version, and the PT/EN button on it leads to the English home page.
+
+English page addresses are set in `hugo.toml` (`/en/projects/`, `/en/testimonials/`) and by `slug` in the front matter (`/en/about-us/`, `/en/join-us/`). Menu names are in `hugo.toml`; buttons and labels are in `i18n/pt.toml` and `i18n/en.toml`.
+
 Colours, fonts and layout live in `assets/css/main.css` (it is inlined into every page at build time).
 
 Hugo resizes and converts photos to WebP at build time. Large originals are fine, but shrinking them to about 2400px before committing keeps the repository small.

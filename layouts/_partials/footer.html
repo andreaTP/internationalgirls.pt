@@ -5,13 +5,13 @@
       <img src="{{ $logo.RelPermalink }}" width="56" height="56" alt="" loading="lazy">
       <span>{{ site.Title }}</span>
     </a>
-    <nav aria-label="Rodapé">
+    <nav aria-label="{{ i18n "navFooter" }}">
       <ul>
         {{- range site.Menus.main }}
         <li><a href="{{ .URL }}">{{ .Name }}</a></li>
         {{- end }}
       </ul>
     </nav>
-    <p class="footer-copy">© {{ now.Year }} {{ site.Title }} · Lisboa</p>
+    <p class="footer-copy">© {{ now.Year }} {{ site.Title }} · {{ i18n "city" }}</p>
   </div>
 </footer>

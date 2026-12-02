@@ -4,10 +4,10 @@
     {{- $logo := (resources.Get "images/logo.png").Resize "320x webp" }}
     <img class="logo-404" src="{{ $logo.RelPermalink }}" width="160" height="160" alt="">
     <p class="big-404">404</p>
-    <h1 class="h-display"><span class="mark">Página não encontrada</span></h1>
+    <h1 class="h-display"><span class="mark">{{ i18n "notFound" }}</span></h1>
     <p class="hero-ctas center-ctas">
-      <a class="btn" href="{{ site.Home.RelPermalink }}">Página inicial</a>
-      <a class="btn btn-light" href="{{ (site.GetPage "/projetos").RelPermalink }}">Projetos</a>
+      <a class="btn" href="{{ site.Home.RelPermalink }}">{{ i18n "home" }}</a>
+      {{ with site.GetPage "/projetos" }}<a class="btn btn-light" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
     </p>
   </div>
 </section>

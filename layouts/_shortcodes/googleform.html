@@ -3,10 +3,10 @@
 {{- with .Get "src" -}}
 {{- $sep := cond (strings.Contains . "?") "&" "?" -}}
 <div class="form-embed">
-  <iframe src="{{ printf "%s%sembedded=true" . $sep }}" height="{{ $height }}" loading="lazy" title="Formulário de inscrição">A carregar…</iframe>
+  <iframe src="{{ printf "%s%sembedded=true" . $sep }}" height="{{ $height }}" loading="lazy" title="{{ i18n "formTitle" }}">{{ i18n "formLoading" }}</iframe>
 </div>
-<p class="form-fallback"><a href="{{ . }}" target="_blank" rel="noopener">Abrir o formulário numa nova janela</a></p>
+<p class="form-fallback"><a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "formOpen" }}</a></p>
 {{- else -}}
 {{- warnf "%s: Google Form URL not set" $.Page.File.Path -}}
-<p class="notice">O formulário de inscrição estará disponível em breve.</p>
+<p class="notice">{{ i18n "formSoon" }}</p>
 {{- end -}}

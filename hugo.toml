@@ -1,38 +1,72 @@
 baseURL = "https://internationalgirls.pt/"
-languageCode = "pt-PT"
 defaultContentLanguage = "pt"
+defaultContentLanguageInSubdir = false
 title = "International Girls"
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term", "rss"]
-
-[params]
-description = "Comunidade de mulheres de todo o mundo que vivem em Lisboa e acreditam no poder do encontro, da partilha e da diversidade."
 
 [imaging]
 quality = 72
 resampleFilter = "Lanczos"
 
-[[menus.main]]
+[languages.pt]
+languageCode = "pt-PT"
+languageName = "Português"
+weight = 1
+[languages.pt.params]
+description = "Comunidade de mulheres de todo o mundo que vivem em Lisboa e acreditam no poder do encontro, da partilha e da diversidade."
+
+[[languages.pt.menus.main]]
 name = "Página inicial"
 pageRef = "/"
 weight = 10
-
-[[menus.main]]
+[[languages.pt.menus.main]]
 name = "Quem somos"
 pageRef = "/quem-somos"
 weight = 20
-
-[[menus.main]]
+[[languages.pt.menus.main]]
 name = "Projetos"
 pageRef = "/projetos"
 weight = 30
-
-[[menus.main]]
+[[languages.pt.menus.main]]
 name = "Testemunhos"
 pageRef = "/testemunhos"
 weight = 40
-
-[[menus.main]]
+[[languages.pt.menus.main]]
 name = "Junta-te a nós"
+pageRef = "/junta-te-a-nos"
+weight = 50
+
+[languages.en]
+languageCode = "en-GB"
+languageName = "English"
+weight = 2
+[languages.en.params]
+description = "A community of women from all over the world who live in Lisbon and believe in the power of meeting, sharing and diversity."
+[languages.en.permalinks.section]
+projetos = "/projects/"
+testemunhos = "/testimonials/"
+[languages.en.permalinks.page]
+projetos = "/projects/:contentbasename/"
+testemunhos = "/testimonials/:contentbasename/"
+
+[[languages.en.menus.main]]
+name = "Home"
+pageRef = "/"
+weight = 10
+[[languages.en.menus.main]]
+name = "About us"
+pageRef = "/quem-somos"
+weight = 20
+[[languages.en.menus.main]]
+name = "Projects"
+pageRef = "/projetos"
+weight = 30
+[[languages.en.menus.main]]
+name = "Testimonials"
+pageRef = "/testemunhos"
+weight = 40
+[[languages.en.menus.main]]
+name = "Join us"
 pageRef = "/junta-te-a-nos"
 weight = 50
