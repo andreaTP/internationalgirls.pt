@@ -13,11 +13,11 @@ founder:
   bio: |
     **Francesca Moja** é italiana e vive em Lisboa desde 2017. Professora qualificada de Italiano para Estrangeiros e de Inglês, soma mais de quinze anos de experiência no ensino, em diversos ciclos, tanto em Itália como em Portugal. É mestre em Interculturalidade pela Universidade de Varese e complementou a sua formação com estudos na Irlanda e num programa Erasmus em Malta, reforçando uma visão internacional e humanista da educação.
 
-    Ao longo do seu percurso, envolveu-se em projectos de apoio a mulheres refugiadas, a comunidades de etnias minoritárias (como a comunidade rom) e no ensino inclusivo a alunos com deficiência física e mental. Realizou também uma marcante experiência de voluntariado internacional na favela de Kibera, em Nairobi, onde trabalhou com meninos de rua, aprofundando ainda mais o seu compromisso com a justiça social e a dignidade humana.
+    Ao longo do seu percurso, envolveu-se em projetos de apoio a mulheres refugiadas, a comunidades de etnias minoritárias (como a comunidade rom) e no ensino inclusivo a alunos com deficiência física e mental. Realizou também uma marcante experiência de voluntariado internacional na favela de Kibera, em Nairóbi, onde trabalhou com meninos de rua, aprofundando ainda mais o seu compromisso com a justiça social e a dignidade humana.
 
     Movida pelos valores da empatia, inclusão e partilha, fundou a associação INTERNATIONAL GIRLS, um espaço de encontro, crescimento e colaboração entre mulheres de diferentes culturas, com o propósito de criar redes de apoio, diálogo e inspiração mútua.
 
-    Publicou um artigo sobre Interlinguística na revista científica da Universidade de Milão, contribuindo para o debate académico sobre a diversidade cultural. Desde 2021, integra a equipa da Junta de Freguesia de Belém Lisboa, onde coordena a área da Cidadania, criando projetos centrados na valorização da diversidade e dos Direitos Humanos.
+    Publicou um artigo sobre Interlinguística na revista científica da Universidade de Milão, contribuindo para o debate académico sobre a diversidade cultural. Desde 2021, integra a equipa da Junta de Freguesia de Belém, em Lisboa, onde coordena a área da Cidadania, criando projetos centrados na valorização da diversidade e dos Direitos Humanos.
 areasTitle: Áreas de Atuação
 areasIntro: "Na ***International Girls*** acreditamos que a integração vai muito além da adaptação: nasce do envolvimento, da partilha e da construção de espaços onde todas as vozes contam. Por isso, organizamos as nossas atividades em três grandes áreas de atuação, que refletem o que somos e o que queremos cultivar."
 areas:
@@ -51,7 +51,7 @@ areas:
       - "“Café sem Fronteiras”: conversas abertas sobre temas atuais"
       - Grupos de apoio emocional
       - Projeto “Passando o Testemunho”
-      - Ações de sensibilização para igualdade e justiça social
+      - Ações de sensibilização para a igualdade e a justiça social
       - Voluntariado dentro da comunidade
 ---
 ***International Girls*** é uma associação criada por nós, mulheres de diferentes origens, culturas e línguas, que nos encontrámos em Lisboa com um desejo comum: criar laços, partilhar experiências e construir uma rede de apoio onde todas nos sintamos em casa.
